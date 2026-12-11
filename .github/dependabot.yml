@@ -21,7 +21,7 @@ updates:
       prefix: "chore(deps)"
     # Hold back majors that break the build/tests until the toolchain catches up:
     # - typescript 6 errors on `baseUrl` in the tsup DTS build (TS5101)
-    # - vitest 4 requires vite >=6; this project is on vite 5
+    # - vitest 5 requires Node >=22.12; CI and engines still cover Node 20
     ignore:
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
